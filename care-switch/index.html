@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CARE SWITCH helps people discover hospitals, explore specialties and find alternative care options in Bengaluru.">
+  <title>CARE SWITCH | Find the right care</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="CARE SWITCH home"><span class="brand-mark">✚</span><span>CARE <b>SWITCH</b></span></a>
+    <nav><a href="#find">Find care</a><a href="#how">How it works</a><a href="#about">About</a></nav>
+    <a class="nav-cta" href="#find">Find a hospital <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> SMARTER HEALTHCARE DISCOVERY</div>
+        <h1>Find the right care.<br><em>At the right time.</em></h1>
+        <p class="hero-text">Discover hospitals and specialists in Bengaluru. Check care options and find an alternative when your preferred doctor isn't available.</p>
+        <div class="hero-actions"><a class="button primary" href="#find">Explore hospitals <span>→</span></a><a class="text-link" href="#how">See how it works <span>↓</span></a></div>
+        <div class="trust-row"><div class="avatar-stack"><span>✚</span><span>♥</span><span>+</span></div><span>One simpler way to explore care options</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <div class="hero-cross">✚</div>
+        <div class="floating-card card-top"><span class="mini-icon">⌕</span><div><b>Care that fits your need</b><small>Search by speciality or hospital</small></div></div>
+        <div class="doctor-art"><div class="doctor-halo"></div><div class="doctor-head"></div><div class="doctor-neck"></div><div class="doctor-coat"></div><div class="doctor-shirt"></div><div class="stethoscope"></div></div>
+        <div class="floating-card card-bottom"><span class="status-dot"></span><div><b>Care alternatives</b><small>Explore another matching hospital</small></div><span class="arrow-round">↗</span></div>
+        <div class="visual-label">BENGALURU · KARNATAKA</div>
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div><strong>01</strong><span>Choose your location</span></div><div><strong>02</strong><span>Find your speciality</span></div><div><strong>03</strong><span>Explore care options</span></div><div><strong>04</strong><span>Request an appointment</span></div>
+    </section>
+
+    <section class="find-section section-wrap" id="find">
+      <div class="section-heading"><div><div class="eyebrow">YOUR CARE, YOUR CHOICE</div><h2>What care are you <em>looking for?</em></h2><p>Search by hospital name, speciality or medical service.</p></div><div class="pilot-tag">PILOT · BENGALURU</div></div>
+      <div class="search-panel">
+        <label class="search-field"><span>⌕</span><input id="searchInput" type="search" placeholder="Try Cardiology, Apollo, MRI scan..." autocomplete="off"></label>
+        <label class="select-field"><small>STATE</small><select id="stateSelect"><option value="Karnataka">Karnataka</option></select></label>
+        <label class="select-field"><small>DISTRICT / CITY</small><select id="districtSelect"><option value="Bengaluru">Bengaluru</option></select></label>
+        <button class="button primary search-button" id="searchButton">Search care <span>→</span></button>
+      </div>
+      <div class="quick-filters"><span>Popular:</span><button data-specialty="Cardiology">Cardiology</button><button data-specialty="Orthopedics">Orthopedics</button><button data-specialty="Neurology">Neurology</button><button data-specialty="Pediatrics">Pediatrics</button><button data-specialty="Diagnostics">Diagnostics</button></div>
+
+      <div class="results-head"><div><h3>Hospitals for your care</h3><p id="resultCount">Explore our Bengaluru demo directory</p></div><select id="sortSelect" aria-label="Sort hospitals"><option value="name">Sort: Name</option><option value="availability">Sort: Available doctors</option></select></div>
+      <div class="hospital-grid" id="hospitalGrid"></div>
+      <div class="empty-state hidden" id="emptyState"><div>⌕</div><h3>No matching hospitals found</h3><p>Try another speciality or search term.</p><button class="button secondary" id="clearSearch">Clear search</button></div>
+    </section>
+
+    <section class="switch-section" id="how">
+      <div class="switch-copy"><div class="eyebrow light">THE CARE SWITCH DIFFERENCE</div><h2>When one door is busy,<br><em>find another way.</em></h2><p>Can't find a suitable available doctor at your preferred hospital? CARE SWITCH helps you explore other hospitals with a matching speciality and a demo appointment slot.</p><a class="button white-button" href="#find">Explore alternatives <span>→</span></a></div>
+      <div class="switch-demo">
+        <div class="demo-label">SAMPLE CARE MATCH</div>
+        <div class="demo-hospital"><span class="hospital-icon">✚</span><div><b>Preferred hospital</b><small>Cardiology · Doctor busy</small></div><span class="busy-pill">BUSY</span></div>
+        <div class="switch-arrow">↓ <span>CARE SWITCH MATCH</span></div>
+        <div class="demo-hospital recommended"><span class="hospital-icon">✚</span><div><b>Alternative hospital</b><small>Cardiology · Demo slot available</small></div><span class="available-pill">MATCH</span></div>
+        <small class="demo-note">Illustrative demonstration only. Availability is sample data, not live hospital information.</small>
+      </div>
+    </section>
+
+    <section class="how-section section-wrap">
+      <div class="section-heading centered"><div class="eyebrow">SIMPLE BY DESIGN</div><h2>Care discovery in <em>four steps</em></h2><p>Less searching. More clarity about where to explore care.</p></div>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-number">01</span><div class="step-icon">⌖</div><h3>Choose location</h3><p>Start with Karnataka and select Bengaluru as your pilot district.</p></article>
+        <article class="step-card"><span class="step-number">02</span><div class="step-icon">⌕</div><h3>Search your need</h3><p>Explore hospitals by name, speciality or diagnostic service.</p></article>
+        <article class="step-card"><span class="step-number">03</span><div class="step-icon">♡</div><h3>Check care options</h3><p>Review sample doctor profiles, facilities and availability status.</p></article>
+        <article class="step-card"><span class="step-number">04</span><div class="step-icon">✓</div><h3>Request appointment</h3><p>Send a demo appointment request or explore a suitable alternative.</p></article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about"><div class="about-inner"><div><div class="eyebrow">OUR PURPOSE</div><h2>Healthcare information<br>should be <em>easier to find.</em></h2></div><p>CARE SWITCH is a hackathon prototype focused on improving hospital discovery and helping people explore alternative care options. We aim to make healthcare information easier to navigate, starting with Bengaluru.</p></div></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">✚</span><span>CARE <b>SWITCH</b></span></a><span>Right Hospital. Right Doctor. Right Time.</span><span>© 2026 CARE SWITCH · Hackathon prototype</span></footer>
+
+  <div class="modal-backdrop hidden" id="hospitalModal" role="dialog" aria-modal="true" aria-labelledby="modalHospitalName">
+    <div class="modal">
+      <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

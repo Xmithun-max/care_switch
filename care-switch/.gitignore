@@ -1,0 +1,7 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+# Dependencies and secrets (not needed for this static prototype)
+node_modules/
+.env

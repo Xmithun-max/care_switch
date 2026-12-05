@@ -1,0 +1,224 @@
+[
+  {
+    "id": "h1",
+    "name": "Aster CMI Hospital",
+    "area": "Hebbal",
+    "city": "Bengaluru",
+    "specialties": [
+      "Cardiology",
+      "Neurology",
+      "Orthopedics"
+    ],
+    "tests": [
+      "MRI",
+      "CT Scan",
+      "X-ray",
+      "Blood Tests"
+    ],
+    "timings": "Demo listing: 24-hour hospital services; confirm departments directly",
+    "phone": "Verify on official hospital website",
+    "doctors": [
+      {
+        "name": "Dr. Ananya Rao",
+        "qualification": "MBBS, MD, DM (Cardiology)",
+        "specialty": "Cardiology",
+        "experience": "12 years (sample profile)",
+        "status": "Busy",
+        "next": "Demo slot: 4:30 PM"
+      },
+      {
+        "name": "Dr. Kiran Kumar",
+        "qualification": "MBBS, MS (Orthopedics)",
+        "specialty": "Orthopedics",
+        "experience": "9 years (sample profile)",
+        "status": "Available",
+        "next": "Demo slot: 2:00 PM"
+      }
+    ]
+  },
+  {
+    "id": "h2",
+    "name": "Manipal Hospital",
+    "area": "Old Airport Road",
+    "city": "Bengaluru",
+    "specialties": [
+      "Cardiology",
+      "Neurology",
+      "Pediatrics"
+    ],
+    "tests": [
+      "MRI",
+      "CT Scan",
+      "Ultrasound",
+      "Laboratory Tests"
+    ],
+    "timings": "Demo listing: confirm department timings directly",
+    "phone": "Verify on official hospital website",
+    "doctors": [
+      {
+        "name": "Dr. Meera Nair",
+        "qualification": "MBBS, MD, DM (Cardiology)",
+        "specialty": "Cardiology",
+        "experience": "10 years (sample profile)",
+        "status": "Available",
+        "next": "Demo slot: 3:15 PM"
+      },
+      {
+        "name": "Dr. Rahul Shetty",
+        "qualification": "MBBS, MD (Pediatrics)",
+        "specialty": "Pediatrics",
+        "experience": "8 years (sample profile)",
+        "status": "Busy",
+        "next": "Demo slot: 5:00 PM"
+      }
+    ]
+  },
+  {
+    "id": "h3",
+    "name": "Narayana Health City",
+    "area": "Bommasandra",
+    "city": "Bengaluru",
+    "specialties": [
+      "Cardiology",
+      "Oncology",
+      "Neurology"
+    ],
+    "tests": [
+      "CT Scan",
+      "MRI",
+      "PET Scan",
+      "Laboratory Tests"
+    ],
+    "timings": "Demo listing: confirm department timings directly",
+    "phone": "Verify on official hospital website",
+    "doctors": [
+      {
+        "name": "Dr. Vivek Menon",
+        "qualification": "MBBS, MD, DM (Cardiology)",
+        "specialty": "Cardiology",
+        "experience": "14 years (sample profile)",
+        "status": "Available",
+        "next": "Demo slot: 1:45 PM"
+      },
+      {
+        "name": "Dr. Sneha Iyer",
+        "qualification": "MBBS, MD (Neurology)",
+        "specialty": "Neurology",
+        "experience": "11 years (sample profile)",
+        "status": "Unavailable",
+        "next": "No demo slot listed"
+      }
+    ]
+  },
+  {
+    "id": "h4",
+    "name": "Sakra World Hospital",
+    "area": "Marathahalli",
+    "city": "Bengaluru",
+    "specialties": [
+      "Orthopedics",
+      "Cardiology",
+      "Neurology"
+    ],
+    "tests": [
+      "MRI",
+      "CT Scan",
+      "X-ray",
+      "Blood Tests"
+    ],
+    "timings": "Demo listing: confirm department timings directly",
+    "phone": "Verify on official hospital website",
+    "doctors": [
+      {
+        "name": "Dr. Arjun Rao",
+        "qualification": "MBBS, MS (Orthopedics)",
+        "specialty": "Orthopedics",
+        "experience": "10 years (sample profile)",
+        "status": "Available",
+        "next": "Demo slot: 11:30 AM"
+      },
+      {
+        "name": "Dr. Nisha Pai",
+        "qualification": "MBBS, MD, DM (Cardiology)",
+        "specialty": "Cardiology",
+        "experience": "7 years (sample profile)",
+        "status": "Busy",
+        "next": "Demo slot: 6:00 PM"
+      }
+    ]
+  },
+  {
+    "id": "h5",
+    "name": "Fortis Hospital",
+    "area": "Bannerghatta Road",
+    "city": "Bengaluru",
+    "specialties": [
+      "Cardiology",
+      "Pediatrics",
+      "Diagnostics"
+    ],
+    "tests": [
+      "MRI",
+      "CT Scan",
+      "Ultrasound",
+      "Laboratory Tests"
+    ],
+    "timings": "Demo listing: confirm department timings directly",
+    "phone": "Verify on official hospital website",
+    "doctors": [
+      {
+        "name": "Dr. Kavya Reddy",
+        "qualification": "MBBS, MD (Pediatrics)",
+        "specialty": "Pediatrics",
+        "experience": "8 years (sample profile)",
+        "status": "Available",
+        "next": "Demo slot: 12:15 PM"
+      },
+      {
+        "name": "Dr. Ajay Prasad",
+        "qualification": "MBBS, MD, DM (Cardiology)",
+        "specialty": "Cardiology",
+        "experience": "13 years (sample profile)",
+        "status": "Unavailable",
+        "next": "No demo slot listed"
+      }
+    ]
+  },
+  {
+    "id": "h6",
+    "name": "BGS Gleneagles Hospital",
+    "area": "Kengeri",
+    "city": "Bengaluru",
+    "specialties": [
+      "Neurology",
+      "Cardiology",
+      "Orthopedics"
+    ],
+    "tests": [
+      "MRI",
+      "CT Scan",
+      "EEG",
+      "Laboratory Tests"
+    ],
+    "timings": "Demo listing: confirm department timings directly",
+    "phone": "Verify on official hospital website",
+    "doctors": [
+      {
+        "name": "Dr. Farhan Ali",
+        "qualification": "MBBS, MD (Neurology)",
+        "specialty": "Neurology",
+        "experience": "9 years (sample profile)",
+        "status": "Available",
+        "next": "Demo slot: 4:00 PM"
+      },
+      {
+        "name": "Dr. Divya Rao",
+        "qualification": "MBBS, MD, DM (Cardiology)",
+        "specialty": "Cardiology",
+        "experience": "10 years (sample profile)",
+        "status": "Busy",
+        "next": "Demo slot: 5:30 PM"
+      }
+    ]
+  }
+]
